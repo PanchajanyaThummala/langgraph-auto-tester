@@ -1,0 +1,18 @@
+[project]
+name = "langgraph-auto-tester"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-core>=1.2.14",
+    "langchain-openai>=1.1.10",
+    "langgraph>=1.0.9",
+    "pydantic>=2.12.5",
+    "pygithub>=2.8.1",
+    "pytest>=9.0.2",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.54.0",
+    "streamlit-extras>=0.7.8",
+    "tenacity>=9.1.4",
+]

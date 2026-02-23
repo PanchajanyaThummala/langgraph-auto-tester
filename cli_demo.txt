@@ -1,0 +1,49 @@
+warning: `VIRTUAL_ENV=/Users/india/Desktop/resume-building/auto-testing-agent/auto_test_crew/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+/Users/india/Desktop/resume-building/langgraph-auto-tester/.venv/lib/python3.13/site-packages/pydantic/main.py:464: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=TestPlan(summary='The new...is_negative_case=True)]), input_type=TestPlan])
+  return self.__pydantic_serializer__.to_python(
+🚀 Starting LangGraph AI Testing Framework for PanchajanyaThummala/calculator-demo on branch 'feature/modulo'...
+
+
+==================================================
+🤖 LANGGRAPH AGENT TEAM INITIALIZED
+==================================================
+
+---SETUP: Cloned PanchajanyaThummala/calculator-demo on feature/modulo---
+╭───────────────────────────────── 🤖 Node Finished: setup_node ─────────────────────────────────╮
+│ Re-initialized sandbox for 
+╰─────────────────────────────────────────────────────────────────────────────────╯
+
+---ANALYZING DIFF---
+╭───────────────────────────────── 🤖 Node Finished: analyzer_node ─────────────────────────────────╮
+│ Processed Git Diff (51 lines).
+│ Generated Test Plan: The new logic added is the modulo function which calculates the remainder of dividing two numbers. It includes error handling for division by zero.
+│  1. test_modulo_positive_a_greater_than_b: Tests modulo when a is greater than b, expecting a remainder of 1.
+│  2. test_modulo_positive_a_less_than_b: Tests modulo when a is less than b, expecting a remainder equal to a.
+│  3. test_modulo_a_zero: Tests modulo when a is zero, expecting a remainder of 0 regardless of b.
+│  4. test_modulo_a_negative_b_positive: Tests modulo when a is negative and b is positive, expecting a positive remainder.
+│  5. test_modulo_a_positive_b_negative: Tests modulo when a is positive and b is negative, expecting a negative remainder.
+│  6. test_modulo_a_negative_b_negative: Tests modulo when both a and b are negative, expecting a positive remainder.
+│  7. [Edge Case] test_modulo_b_zero_raises_valueerror: Tests that modulo raises a ValueError when b is zero, ensuring proper error handling.
+╰─────────────────────────────────────────────────────────────────────────────────╯
+
+---WRITING TESTS---
+╭───────────────────────────────── 🤖 Node Finished: coder_node ─────────────────────────────────╮
+│ Wrote Pytest File (28 lines of python).
+╰─────────────────────────────────────────────────────────────────────────────────╯
+
+---EXECUTING TESTS---
+Wrote generated test code to _repo_sandbox/tests/test_calculator.py
+✅ Tests Passed!
+╭───────────────────────────────── 🤖 Node Finished: runner_node ─────────────────────────────────╮
+│ Test Execution Result: PASS
+╰─────────────────────────────────────────────────────────────────────────────────╯
+
+---RELEASING TO GITHUB---
+✅ Updated test file. PR already exists at https://github.com/PanchajanyaThummala/calculator-demo/pull/4
+╭───────────────────────────────── 🤖 Node Finished: releaser_node ─────────────────────────────────╮
+│ Pushed passing tests to GitHub successfully.
+╰─────────────────────────────────────────────────────────────────────────────────╯
+
+
+✅ LangGraph Execution Completed Successfully for PanchajanyaThummala/calculator-demo!
